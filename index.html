@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KiwiCV Privacy Policy</title>
+  <style>
+    :root {
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e7e5e4;
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --fern: #4f7a5a;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 500;
+      margin: 0 0 0.35rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-family: system-ui, sans-serif;
+      font-size: 0.92rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 2rem 0 0.6rem;
+    }
+    p, li { font-size: 1.02rem; }
+    ul { padding-left: 1.2rem; }
+    a { color: var(--fern); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.1rem 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>KiwiCV Privacy Policy</h1>
+    <p class="meta">Effective 18 August 2026 · Last updated 18 August 2026<br>
+      Operator: Sonny Labs (“we”, “us”)<br>
+      App: KiwiCV for Android (<code>com.sonnylabs.kiwicv</code>)</p>
+
+    <div class="card">
+      <p>KiwiCV scores a CV against New Zealand IT hiring. This policy explains what the app handles, what leaves your phone, and what stays on it.</p>
+    </div>
+
+    <h2>1. What KiwiCV does</h2>
+    <p>You pick a PDF resume on your device. The app extracts text from that PDF, sends that text to Google’s Gemini API, and shows a score plus a short breakdown. Scoring is limited to one successful analysis every 7 days.</p>
+    <p>This version does not rewrite your CV, create an account, or require you to sign in.</p>
+
+    <h2>2. Information the app handles</h2>
+    <p>When you analyse a CV, KiwiCV may process:</p>
+    <ul>
+      <li>The resume file you choose (PDF), including the text extracted from it. A resume often contains your name, contact details, work history, education, and other personal information you put in the document.</li>
+      <li>The analysis result (overall score, category scores, and related text returned by the model).</li>
+      <li>The file name of the PDF you selected.</li>
+      <li>A local timestamp of your last successful analysis, used only to enforce the 7-day limit on this device.</li>
+    </ul>
+    <p>We do not ask you to create a KiwiCV account, and we do not collect a separate email, phone number, or payment method in this version of the app.</p>
+
+    <h2>3. What is sent off the device</h2>
+    <p>To generate a score, extracted resume text is sent over HTTPS to <strong>Google’s Gemini API</strong> (Google LLC). Google processes that content to return the analysis.</p>
+    <p>KiwiCV currently uses Google’s Gemini API under our developer account. Google’s handling of API prompts and outputs is governed by Google’s terms and privacy policy for the Gemini API / Google AI, including any rules that apply to unpaid or paid usage. You should read those terms as well.</p>
+    <p>We do not sell your resume or analysis results. We do not use your CV to train our own models.</p>
+    <p>Relevant Google documents:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+      <li><a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a></li>
+    </ul>
+
+    <h2>4. What stays on your device</h2>
+    <p>Recent analysis history (file name, scores, and result text) is stored locally on your phone using the app’s on-device database. The 7-day analysis limit is also stored locally.</p>
+    <p>Android backup for this app is disabled, so this local history is not meant to be copied into your Google account backup.</p>
+    <p>Uninstalling KiwiCV deletes this local data. Clearing the app’s storage does the same.</p>
+
+    <h2>5. Permissions</h2>
+    <p>KiwiCV uses the Internet permission so it can call the Gemini API. You choose the PDF through the system file picker. The app does not require access to your full photo library or contacts.</p>
+
+    <h2>6. Children</h2>
+    <p>KiwiCV is not directed at children. Do not use it to submit a child’s personal information.</p>
+
+    <h2>7. Payments (later)</h2>
+    <p>The app is free to download. If we later add paid features (for example through Google Play billing), we will update this policy. Google Play would then process payment details under Google’s own terms. We still would not need your card number inside KiwiCV.</p>
+
+    <h2>8. How long we keep data</h2>
+    <p>We do not operate a KiwiCV user database in the cloud for this version. Resume text is sent to Google for the analysis request. Local history remains on your device until you delete it or uninstall the app.</p>
+
+    <h2>9. Your choices</h2>
+    <ul>
+      <li>Do not upload a CV if you do not want that text sent to Google for scoring.</li>
+      <li>Remove personal details from a CV before analysing it if you want to limit what is processed.</li>
+      <li>Delete the app, or clear app storage, to remove local history and the local 7-day limit on that device.</li>
+    </ul>
+
+    <h2>10. Changes</h2>
+    <p>If this policy changes, we will update this page and the “Last updated” date. Material changes may also be noted in an app update.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions about this policy or KiwiCV privacy: open an issue on this public repository<br>
+      <a href="https://github.com/LoveEvaEverything/kiwicv-privacy/issues">github.com/LoveEvaEverything/kiwicv-privacy/issues</a></p>
+  </main>
+</body>
+</html>
